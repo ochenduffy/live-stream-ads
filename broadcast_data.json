@@ -1,17 +1,1 @@
-{
-  "ZuCount": 1500,
-  "Ad_Playlist": [
-    {
-      "Slot": 1,
-      "Img": "https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC)",
-      "Link": "https://radioactive.ink",
-      "Seconds": 8
-    },
-    {
-      "Slot": 2,
-      "Img": "https://placehold.co/1024x512/0066ff/ffffff.jpg?text=AD+SLOT+2+(8+SEC)",
-      "Link": "https://github.com",
-      "Seconds": 8
-    }
-  ]
-}
+{\: 1500, \: [{"Img":"https://storage.tally.so/private/Screenshot-2026-04-05-182807.png?id=7koWJA&accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijdrb1dKQSIsImZvcm1JZCI6IkVxbHowMiIsImlhdCI6MTc5NTU1MjkzMX0.CCS6D1jetAx8Nf4XQAjPZpMcxxLvp-azUZUrQACphcQ&signature=2302d44fb41662789cd4bc79181947608df141bff3962979ccc3420d2424c817","Link":"asafsnkjf.com","Slot":1,"Seconds":1},{"Img":"[https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC](https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC))","Link":"dwfdwfwfwe.com","Slot":2,"Seconds":8},{"Img":null,"Link":null,"Slot":3,"Seconds":5},{"Img":"[https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC](https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC))","Link":"dwfdwfwfwe.com","Slot":4,"Seconds":8},{"Img":"[https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC](https://placehold.co/1024x512/ff2a2a/ffffff.jpg?text=AD+SLOT+1+(8+SEC))","Link":"dwfdwfwfwe.com","Slot":5,"Seconds":8}]}
